@@ -5,6 +5,15 @@ SentriSend is an outbound email security gateway for AI agents and applications.
 - Website: https://sentrisend.com
 - MCP server (hosted): https://sentrisend.com/mcp
 
+## Use SentriSend in ChatGPT and Claude
+
+SentriSend is listed in both directories, so your AI assistant can check an email address before it writes to it. Sign in with your email; if you don't have a key yet, a free one (100 requests a month, no card) is created during sign-in.
+
+- **ChatGPT:** [SentriSend in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae815ff1481919b7ac31c4a153f6f)
+- **Claude:** [SentriSend](https://claude.ai/directory/connectors/sentrisend) (address checks) and [SentriSend Email Gateway](https://claude.ai/directory/connectors/sentrisend-email-gateway) (check and send, with a receipt)
+
+To send email from ChatGPT, or to use Grok or a local model, see the guide: [Use SentriSend with any AI](https://dev.to/danby/use-sentrisend-with-any-ai-claude-grok-and-local-llama-3gd5).
+
 ## MCP email gateway (for AI agents)
 
 Now in Claude's Connectors Directory: [SentriSend Email Gateway](https://claude.ai/directory/connectors/sentrisend-email-gateway) (validate and send) and [SentriSend](https://claude.ai/directory/connectors/sentrisend) (validation only). Also on the official MCP Registry as `com.sentrisend/email-gateway`.
