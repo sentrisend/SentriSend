@@ -14,26 +14,27 @@ SentriSend is listed in both directories, so your AI assistant can check an emai
 
 To send email from ChatGPT, or to use Grok or a local model, see the guide: [Use SentriSend with any AI](https://dev.to/danby/use-sentrisend-with-any-ai-claude-grok-and-local-llama-3gd5).
 
-## MCP email gateway (for AI agents)
+## Email checks for AI agents (MCP)
 
-Now in Claude's Connectors Directory: [SentriSend Email Gateway](https://claude.ai/directory/connectors/sentrisend-email-gateway) (validate and send) and [SentriSend](https://claude.ai/directory/connectors/sentrisend) (validation only). Also on the official MCP Registry as `com.sentrisend/email-gateway`.
+Agents that can send email may use wrong or invalid addresses, cause bounces or be misused for subscription bombing. SentriSend puts an address check in front of the send, and returns a signed public receipt after a gateway send.
 
-- Endpoint: `https://sentrisend.com/mcp/gateway` (Streamable HTTP)
-- Sign-in: OAuth in Claude (no key to paste), or `Authorization: Bearer YOUR_API_KEY` for Grok, llama.cpp, LocalAI and other tools
-- Tools: `validate_email` and `send_email` (one recipient per call)
-- Free keys send only to your own verified address. Developer Pro ($29/month) can send to other recipients.
-- Completed sends return an Ed25519-signed public receipt. It records provider acceptance, not delivery. Check one at https://sentrisend.com/receipts
+- Overview: [sentrisend.com/agents](https://sentrisend.com/agents)
+- Claude: [SentriSend Email Gateway](https://claude.ai/directory/connectors/sentrisend-email-gateway) (check and send) and [SentriSend](https://claude.ai/directory/connectors/sentrisend) (checks only), in Claude's Connectors Directory
+- ChatGPT: [SentriSend in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae815ff1481919b7ac31c4a153f6f) (checks only)
+- Official MCP Registry: `com.sentrisend/email-gateway` and `com.sentrisend/validation`
 
-Setup guide: https://sentrisend.com/mcp-gateway-setup.md
-Guide: [Use SentriSend with any AI: Claude, Grok and local Llama](https://dev.to/danby/use-sentrisend-with-any-ai-claude-grok-and-local-llama-3gd5)
+| Server | URL | Tools |
+| --- | --- | --- |
+| Checks only | `https://sentrisend.com/mcp` | `validate_email` (never sends) |
+| Check and send | `https://sentrisend.com/mcp/gateway` | `validate_email`, `send_email` (one recipient per call) |
 
-Validation only? Use `com.sentrisend/validation` at `https://sentrisend.com/mcp`.
-- OpenAPI description: https://sentrisend.com/openapi.json
-- LLM-readable summary: https://sentrisend.com/llms.txt
-- Receipt verifier: https://sentrisend.com/receipts
-- Article: https://dev.to/danby/how-to-prove-what-your-ai-agent-emailed-m02
+Sign-in: OAuth in Claude and ChatGPT (a free key is created during sign-in if you don't have one), or `Authorization: Bearer YOUR_API_KEY` for Grok, llama.cpp, LocalAI and other tools.
 
-This repository contains documentation and examples only. It does not contain the SentriSend service source code.
+Free keys: 100 requests a month, no card, and sends only to your own confirmed address. Developer Pro ($29/month): 50,000 requests a month, shared between checks and sends, and sends to other recipients.
+
+Completed sends return an Ed25519-signed public receipt. It records provider acceptance, not delivery. Check one at [sentrisend.com/receipts](https://sentrisend.com/receipts).
+
+Setup guides: [checks only](https://sentrisend.com/mcp-setup.md) · [check and send](https://sentrisend.com/mcp-gateway-setup.md) · [Use SentriSend with any AI](https://dev.to/danby/use-sentrisend-with-any-ai-claude-grok-and-local-llama-3gd5)
 
 ## What it does
 
