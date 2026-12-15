@@ -1,6 +1,7 @@
 # SentriSend
 
-SentriSend is an outbound email security gateway for AI agents and applications. It checks a recipient before a message is sent, applies your policy, and returns a signed receipt you can verify without trusting us.
+SentriSend checks email addresses before AI agents and applications send, and can send through a governed gateway. 
+It checks a recipient before a message is sent, applies your policy, and returns a signed receipt you can check without trusting us.
 
 - Website: https://sentrisend.com
 - MCP server (hosted): https://sentrisend.com/mcp
