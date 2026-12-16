@@ -26,13 +26,15 @@ Agents that can send email may use wrong or invalid addresses, cause bounces or 
 - ChatGPT: [SentriSend in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae815ff1481919b7ac31c4a153f6f) (checks only)
 - Official MCP Registry: `com.sentrisend/email-gateway` and `com.sentrisend/validation`
 
+- **Meta Muse:** tested December 2026. In a Muse chat, type: *Create a Custom Connector named SentriSend for this remote MCP server: https://sentrisend.com/mcp*, then enter your SentriSend API key in Muse's own form when it asks. See [sentrisend.com/agents](https://sentrisend.com/agents).
+
 | Server | URL | Tools |
 | --- | --- | --- |
 | Checks only | `https://sentrisend.com/mcp` | `validate_email` (never sends) |
 | Check and send | `https://sentrisend.com/mcp/gateway` | `validate_email`, `send_email` (one recipient per call) |
 
-Sign-in: OAuth in Claude and ChatGPT (a free key is created during sign-in if you don't have one), or `Authorization: Bearer YOUR_API_KEY` for Grok, llama.cpp, LocalAI and other tools.
-
+Sign-in: OAuth in Claude and ChatGPT (a free key is created during sign-in if you don't have one), or 
+`Authorization: Bearer YOUR_API_KEY` for Meta Muse, Grok, llama.cpp, LocalAI and other tools.
 Free keys: 100 requests a month, no card, and sends only to your own confirmed address. Developer Pro ($29/month): 50,000 requests a month, shared between checks and sends, and sends to other recipients.
 
 Completed sends return an Ed25519-signed public receipt. It records provider acceptance, not delivery. Check one at [sentrisend.com/receipts](https://sentrisend.com/receipts).
