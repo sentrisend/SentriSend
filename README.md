@@ -1,5 +1,7 @@
 # SentriSend
 
+[![SentriSend Email Gateway MCP connector on Glama](https://glama.ai/mcp/connectors/com.sentrisend/email-gateway/badges/score.svg)](https://glama.ai/mcp/connectors/com.sentrisend/email-gateway) [![SentriSend Email Validation MCP connector on Glama](https://glama.ai/mcp/connectors/com.sentrisend/validation/badges/score.svg)](https://glama.ai/mcp/connectors/com.sentrisend/validation) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sentrisend/sentrisend)
+
 SentriSend checks email addresses before AI agents and applications send, and can send through a governed gateway. 
 It checks a recipient before a message is sent, applies your policy, and returns a signed receipt you can check without trusting us.
 
